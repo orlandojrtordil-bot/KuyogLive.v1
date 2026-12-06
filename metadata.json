@@ -1,0 +1,6 @@
+{
+  "name": "KuyogLive",
+  "description": "A calm, formal study and wellness companion app featuring Kuyo and Yogi mascots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
